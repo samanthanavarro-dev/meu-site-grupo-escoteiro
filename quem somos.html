@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quem Somos</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #135730;
+      color: #fff;
+    }
+
+    .navbar {
+      background-color: #135730;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .logo-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .logo {
+      max-width: 200px;
+    }
+
+    .section-quem-somos {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 60px 20px;
+      background-image: url("imagens/logo.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      z-index: 1;
+    }
+
+    .section-quem-somos::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(69, 175, 69, 0.65);
+      z-index: 2;
+    }
+
+    .container-quem-somos {
+      position: relative;
+      z-index: 3;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      color: #e9120a;
+      animation: fadeIn 1.2s ease-out forwards;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .titulo-quem-somos {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .texto-quem-somos {
+      font-size: 20px;
+      font-weight: normal;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .marco-historico {
+      text-align: left;
+      background-color: #0b3d21;
+      padding: 20px;
+      border-left: 6px solid #e9120a;
+      border-radius: 8px;
+      color: #f3f2ee;
+    }
+
+    .marco-historico h3 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .marco-historico p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 10px 0 0;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .titulo-quem-somos {
+        font-size: 24px;
+      }
+
+      .texto-quem-somos,
+      .marco-historico p {
+        font-size: 16px;
+      }
+
+      .marco-historico {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navegação no topo -->
+  <nav class="navbar">
+    <a href="index.html">Início</a>
+    <a href="missao.html">Nossa Missão</a>
+    <a href="quem somos.html">Quem Somos</a>
+    <a href="noticias.html">Notícias</a>
+    <a href="contato.html">Fale Conosco</a>
+    <a href="redes sociais.html">Redes Sociais</a>
+    <a href="atividades.html">Atividades</a>
+  </nav>
+
+  <!-- Logo centralizado abaixo do menu -->
+<div class="logo-container">
+  <img src="imagens/logo.png" alt="Logo GE Imigrantes" class="logo">
+
+  <div class="subtitulo-logo">
+    <h2>Desde Abril de 2024 Formando Líderes</h2>
+  </div>
+</div>
+  
+<!-- Seção Quem Somos -->
+<section class="section-quem-somos">
+  <div class="container-quem-somos">
+    <h2 class="titulo-quem-somos">Quem Somos?</h2>
+
+    <div class="texto-quem-somos">
+      <p>
+        O Grupo Escoteiro Imigrantes 007 nasceu do sonho do Chefe Renato, que acreditava profundamente que o escotismo deveria alcançar cada vez mais crianças e adolescentes, sem distinção de classes sociais. Sua visão era criar um espaço onde todos pudessem crescer e se desenvolver através dos valores escoteiros.
+      </p>
+      <p>
+        Com esse ideal transformador, no início de 2024, Chefe Renato reuniu um time de escotistas apaixonados: os chefes Ana, Lucilene, João e Samantha. Unidos pela amizade, dedicação e amor incondicional ao movimento escoteiro, eles deram vida a um novo e emocionante capítulo do escotismo em Valinhos-SP.
+      </p>
+      <p>
+        Pensando em homenagear os imigrantes que enriquecem nossa cidade com suas culturas e histórias, foi escolhido com carinho o nome "Grupo Escoteiro Imigrantes", inscrito na Associação Sempre Alerta Brasil com o emblemático numeral 007.
+      </p>
+    </div>
+
+    <div class="marco-historico">
+      <h3>🎉 Marco Histórico</h3>
+      <p>
+        No dia 05 de abril de 2024, inauguramos oficialmente o Grupo Escoteiro Imigrantes 007. O que começou como um sonho hoje já conta com aproximadamente 49 famílias ativas, formando uma comunidade vibrante e acolhedora.
+      </p>
+    </div>
+  </div>
+</section>
